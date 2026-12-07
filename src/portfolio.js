@@ -10,7 +10,7 @@ const about = {
 
   description:
     'Informatics Engineering student at Institut Teknologi Sumatera (ITERA). I enjoy turning data into clear, meaningful visuals and building clean, usable web interfaces, from Tableau dashboards to React applications. I am looking for an internship where I can grow as a web developer or data visualization practitioner.',
-  resume: '', // TODO: link CV kamu (Google Drive / PDF di repo)
+  resume: 'https://drive.google.com/file/d/10NQrnBdbmgTau17uiAnL46h5U354gXCJ/view?usp=sharing',
   social: {
     linkedin: 'https://www.linkedin.com/in/mega-zayyani',
     github: 'https://github.com/01-123140180-MegaZayyani',
