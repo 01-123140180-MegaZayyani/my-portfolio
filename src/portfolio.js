@@ -30,7 +30,7 @@ const projects = [
   {
     name: 'Movie Database Explorer',
     description:
-      'Developed a React web app that lets users search and browse movies from an online movie database through a REST API. Deployed it on Vercel as the midterm project for Web Application Development.',
+      'Developed a React web app that lets users search and browse movies from an online movie database through a REST API. Deployed it on Vercel.',
     stack: ['React', 'JavaScript', 'REST API', 'Vercel'],
     sourceCode: 'https://github.com/01-123140180-MegaZayyani/Movie-database-explorer',
     livePreview: 'https://uts-pemweb-123140180.vercel.app',
@@ -39,7 +39,7 @@ const projects = [
   {
     name: 'Personal Bookshelf (Rak Buku Pribadi)',
     description:
-      'Developed a personal bookshelf web app to organize and keep track of my books. Deployed it on GitHub Pages as the midterm project for Web Application Development.',
+      'Developed a personal bookshelf web app to organize and keep track of my books. Deployed it on GitHub Pages.',
     stack: ['React', 'JavaScript', 'GitHub Pages'],
     sourceCode: 'https://github.com/01-123140180-MegaZayyani/uts-paw',
     livePreview: 'https://01-123140180-megazayyani.github.io/uts-paw/',
@@ -57,7 +57,7 @@ const projects = [
   {
     name: 'Notes App (Kotlin Multiplatform)',
     description:
-      'Built a cross-platform notes app in Kotlin and Compose Multiplatform, growing it across weeks 5–9 of the practicum. Added multi-screen navigation (bottom navigation, FAB, parameterized routes), SQLDelight local storage with search and a theme toggle, and an AI "Auto Summarize" feature using the Gemini API through Ktor.',
+      'Built a cross-platform notes app in Kotlin and Compose Multiplatform, growing it across 4 weeks. Added multi-screen navigation (bottom navigation, FAB, parameterized routes), SQLDelight local storage with search and a theme toggle, and an AI "Auto Summarize" feature using the Gemini API through Ktor.',
     stack: [
       'Kotlin Multiplatform',
       'Compose Multiplatform',
@@ -68,7 +68,7 @@ const projects = [
     sourceCode:
       'https://github.com/01-123140180-MegaZayyani/pengembangan-aplikasi-mobile/tree/master/tugas-minggu-9',
     livePreview: '',
-    image: 'notes-app.png',
+    // image: 'notes-app.png',
   },
   {
     name: 'Course Management REST API',
